@@ -16,12 +16,18 @@
 $(call inherit-product, vendor/google/pixel/pixel-vendor.mk)
 $(call inherit-product, vendor/aospa/prebuilt/pixel/packages.mk)
 
+# Dexpreopt
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    NexusLauncherRelease
+
 # Overlays
 PRODUCT_PACKAGES += \
     AOSPAPixelSetupWizardOverlay \
     PixelDocumentsUIGoogleOverlay \
     PixelDocumentsUIOverlay \
     PixelFrameworksOverlay \
+    PixelLauncherFrameworksOverlay \
+    PixelLauncherSystemUIOverlay \
     PixelSettingsOverlay \
     PixelSetupWizardOverlay \
     PixelSetupWizardOverlay2024 \

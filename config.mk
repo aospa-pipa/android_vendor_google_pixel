@@ -26,8 +26,8 @@ PRODUCT_PACKAGES += \
     PixelDocumentsUIGoogleOverlay \
     PixelDocumentsUIOverlay \
     PixelFrameworksOverlay \
-    PixelLauncherFontOverlay \
     PixelLauncherFrameworksOverlay \
+    PixelLauncherOverlay \
     PixelLauncherSystemUIOverlay \
     PixelSettingsOverlay \
     PixelSetupWizardOverlay \

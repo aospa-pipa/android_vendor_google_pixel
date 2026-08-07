@@ -3,5 +3,6 @@
     <dimen name="enhanced_smartspace_icon_margin">4.0dip</dimen>
     <dimen name="enhanced_smartspace_subtitle_size">16.0sp</dimen>
     <dimen name="enhanced_smartspace_title_size">20.0sp</dimen>
+    <dimen name="max_depth_blur_radius_enhanced">12dp</dimen>
     <item type="dimen" name="smartspaceLetterSpacing">0.01</item>
 </resources>

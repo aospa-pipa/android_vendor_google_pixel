@@ -27,6 +27,7 @@ PRODUCT_PACKAGES += \
     PixelDocumentsUIOverlay \
     PixelFrameworksOverlay \
     PixelLauncherFrameworksOverlay \
+    PixelLauncherImmersiveNavigationOverlay \
     PixelLauncherOverlay \
     PixelLauncherSystemUIOverlay \
     PixelSettingsOverlay \

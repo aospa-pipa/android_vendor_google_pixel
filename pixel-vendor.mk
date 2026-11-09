@@ -108,6 +108,7 @@ PRODUCT_PACKAGES += \
     MarkupGoogle_v2 \
     SoundPickerPrebuilt_33000242 \
     SettingsIntelligenceGooglePrebuilt \
+    WeatherPixelPrebuilt_10006113 \
     Flipendo \
     NexusLauncherRelease \
     SetupWizardPixelPrebuilt_versioned \

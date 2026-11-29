@@ -5,6 +5,9 @@
 -->
 <resources>
 
+    <!-- The name of the package that will hold the home role by default. -->
+    <string name="config_defaultHome" translatable="false">com.google.android.apps.nexuslauncher</string>
+
     <!-- Component name for the activity that will be presenting the Recents UI, which will receive
          special permissions for API related to fetching and presenting recent tasks. The default
          configuration uses Launcehr3QuickStep as default launcher and points to the corresponding
